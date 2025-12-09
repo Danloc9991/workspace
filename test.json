@@ -1,0 +1,6 @@
+{"test1":1, 
+"Test":{
+    "uri":"https://accesvault.vault.azure.net/secrets/Test"
+},
+"test2":true
+}
